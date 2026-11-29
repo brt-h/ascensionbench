@@ -26,7 +26,7 @@
   ],
   "fingerprint_note": "This edition holds runs under two fingerprints: interface v10 and v10.1, a minor revision of it. A climb continued above Ascension 5 after the cap was raised plays its higher ascensions under v10.1 whichever version its first six were played under; its own page says which. v10.1 says which card reward is open when a rewards screen has two or more, and shows a rejected action as it was sent. Nothing else the model sees changed: replayed under v10.1, this edition's v10 runs differ at no more than 1.2% of any row's decision points."
  },
- "generated": "2026-11-29",
+ "generated": "2026-11-28",
  "results_as_of": "2026-11-28",
  "rows": [
   {
@@ -570,12 +570,12 @@
    "configuration": "claude-opus-5-5 (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 146.33333333333334,
+   "mean_floor": 148,
    "floor_interval": [
-    17.307097229542762,
-    275.3595694371239
+    80.32481186333256,
+    215.67518813666743
    ],
-   "lower_bound": false,
+   "lower_bound": true,
    "preliminary": false,
    "win_rate": 1.0,
    "win_interval": [
@@ -590,15 +590,15 @@
     "2026-10-17"
    ],
    "seconds_measured": 3.211,
-   "attempts": 3,
-   "seeds": 3,
+   "attempts": 4,
+   "seeds": 4,
    "per_seed": 1,
-   "decisions_per_attempt": 2797.6666666666665,
+   "decisions_per_attempt": 2098.25,
    "decisions_per_floor": 14.322655938442294,
    "games": {
-    "started": 13,
+    "started": 12,
     "completed": 12,
-    "excluded": 1,
+    "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
    },
@@ -625,7 +625,7 @@
      "ascension": 3,
      "played": 1,
      "won": 0,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 4,
@@ -736,7 +736,30 @@
    "memory": "own note",
    "track": "track 1",
    "cohort": "default",
-   "in_progress": null,
+   "in_progress": {
+    "kind": "continuation",
+    "label": "in progress \u00b7 3 of 4 climbs finished \u00b7 1 still climbing above A2",
+    "short": "in progress \u00b7 1 still climbing above A2",
+    "since": "2026-11-27",
+    "planned": 4,
+    "climbs": 4,
+    "finished": 3,
+    "still_climbing": 1,
+    "above": 2,
+    "highest_rung": 3,
+    "bound": true,
+    "games_finished": 12,
+    "seeds_played": [
+     "E01",
+     "E02",
+     "E03",
+     "E04"
+    ],
+    "open_not_played": 0,
+    "seeds_climbing": [
+     "E04"
+    ]
+   },
    "single_climb": false
   },
   {
