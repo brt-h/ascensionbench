@@ -33,10 +33,10 @@
    "configuration": "gpt-6.1-sol (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 430.575,
+   "mean_floor": 431.85,
    "floor_interval": [
-    325.06819429042133,
-    536.0818057095787
+    326.3013049038384,
+    537.3986950961616
    ],
    "lower_bound": true,
    "preliminary": false,
@@ -45,8 +45,8 @@
     0.834958291820748,
     0.9861796228538989
    ],
-   "cost_per_attempt": 33.501009950000004,
-   "cost_per_decision": 0.0048477890696505,
+   "cost_per_attempt": 33.60193615,
+   "cost_per_decision": 0.0048476974619582275,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -56,11 +56,11 @@
    "attempts": 40,
    "seeds": 20,
    "per_seed": 2,
-   "decisions_per_attempt": 6910.575,
-   "decisions_per_floor": 15.835372243505375,
+   "decisions_per_attempt": 6931.525,
+   "decisions_per_floor": 15.836690573867823,
    "games": {
-    "started": 353,
-    "completed": 350,
+    "started": 354,
+    "completed": 351,
     "excluded": 3,
     "excluded_cutoff": 0,
     "rerun": 3
@@ -134,15 +134,15 @@
     },
     {
      "ascension": 11,
-     "played": 12,
-     "won": 12,
-     "in_progress": 1
+     "played": 13,
+     "won": 13,
+     "in_progress": 0
     },
     {
      "ascension": 12,
      "played": 12,
      "won": 10,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 13,
@@ -211,7 +211,7 @@
     "above": 5,
     "highest_rung": 20,
     "bound": true,
-    "games_finished": 350
+    "games_finished": 351
    },
    "single_climb": false
   },
