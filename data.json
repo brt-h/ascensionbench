@@ -570,20 +570,20 @@
    "configuration": "claude-opus-5-5 (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 148,
+   "mean_floor": 160.5,
    "floor_interval": [
-    80.32481186333256,
-    215.67518813666743
+    79.359,
+    241.64100000000002
    ],
-   "lower_bound": true,
+   "lower_bound": false,
    "preliminary": false,
    "win_rate": 1.0,
    "win_interval": [
     0.5100999795960008,
     1.0
    ],
-   "cost_per_attempt": 38.629773,
-   "cost_per_decision": 0.018410472060050042,
+   "cost_per_attempt": 42.388063,
+   "cost_per_decision": 0.018508050649492416,
    "api_equivalent": false,
    "price_basis": "list",
    "price_dates": [
@@ -593,11 +593,11 @@
    "attempts": 4,
    "seeds": 4,
    "per_seed": 1,
-   "decisions_per_attempt": 2098.25,
-   "decisions_per_floor": 14.322655938442294,
+   "decisions_per_attempt": 2290.25,
+   "decisions_per_floor": 14.37541037354967,
    "games": {
-    "started": 12,
-    "completed": 12,
+    "started": 13,
+    "completed": 13,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -623,9 +623,9 @@
     },
     {
      "ascension": 3,
-     "played": 1,
+     "played": 2,
      "won": 0,
-     "in_progress": 1
+     "in_progress": 0
     },
     {
      "ascension": 4,
@@ -736,30 +736,7 @@
    "memory": "own note",
    "track": "track 1",
    "cohort": "default",
-   "in_progress": {
-    "kind": "continuation",
-    "label": "in progress \u00b7 3 of 4 climbs finished \u00b7 1 still climbing above A2",
-    "short": "in progress \u00b7 1 still climbing above A2",
-    "since": "2026-11-27",
-    "planned": 4,
-    "climbs": 4,
-    "finished": 3,
-    "still_climbing": 1,
-    "above": 2,
-    "highest_rung": 3,
-    "bound": true,
-    "games_finished": 12,
-    "seeds_played": [
-     "E01",
-     "E02",
-     "E03",
-     "E04"
-    ],
-    "open_not_played": 0,
-    "seeds_climbing": [
-     "E04"
-    ]
-   },
+   "in_progress": null,
    "single_climb": false
   },
   {
