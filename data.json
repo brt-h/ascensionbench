@@ -33,10 +33,10 @@
    "configuration": "gpt-6.1-sol (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 520.3,
+   "mean_floor": 521.575,
    "floor_interval": [
-    404.1764312736292,
-    636.4235687263707
+    405.34057367901266,
+    637.8094263209874
    ],
    "lower_bound": true,
    "preliminary": false,
@@ -45,8 +45,8 @@
     0.834958291820748,
     0.9861796228538989
    ],
-   "cost_per_attempt": 39.93845955,
-   "cost_per_decision": 0.0048287778634191455,
+   "cost_per_attempt": 40.02527635,
+   "cost_per_decision": 0.004828124927246902,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -56,11 +56,11 @@
    "attempts": 40,
    "seeds": 20,
    "per_seed": 2,
-   "decisions_per_attempt": 8270.925,
-   "decisions_per_floor": 15.826570857298567,
+   "decisions_per_attempt": 8290.025,
+   "decisions_per_floor": 15.82739899158258,
    "games": {
-    "started": 428,
-    "completed": 425,
+    "started": 429,
+    "completed": 426,
     "excluded": 3,
     "excluded_cutoff": 0,
     "rerun": 3
@@ -134,15 +134,15 @@
     },
     {
      "ascension": 11,
-     "played": 16,
-     "won": 15,
-     "in_progress": 1
+     "played": 17,
+     "won": 16,
+     "in_progress": 0
     },
     {
      "ascension": 12,
      "played": 15,
      "won": 13,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 13,
@@ -201,17 +201,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 39 of 40 climbs finished \u00b7 1 still climbing above A10",
-    "short": "in progress \u00b7 1 still climbing above A10",
+    "label": "in progress \u00b7 39 of 40 climbs finished \u00b7 1 still climbing above A11",
+    "short": "in progress \u00b7 1 still climbing above A11",
     "since": "2026-11-19",
     "planned": 40,
     "climbs": 40,
     "finished": 39,
     "still_climbing": 1,
-    "above": 10,
+    "above": 11,
     "highest_rung": 20,
     "bound": true,
-    "games_finished": 425
+    "games_finished": 426
    },
    "single_climb": false
   },
