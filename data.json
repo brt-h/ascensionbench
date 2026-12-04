@@ -33,20 +33,20 @@
    "configuration": "gpt-6.1-sol (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 522.85,
+   "mean_floor": 523.55,
    "floor_interval": [
-    406.4436294885405,
-    639.2563705114595
+    407.02334723586495,
+    640.0766527641349
    ],
-   "lower_bound": true,
+   "lower_bound": false,
    "preliminary": false,
    "win_rate": 0.95,
    "win_interval": [
     0.834958291820748,
     0.9861796228538989
    ],
-   "cost_per_attempt": 40.099226599999994,
-   "cost_per_decision": 0.004827771248321986,
+   "cost_per_attempt": 40.132958450000004,
+   "cost_per_decision": 0.004826936294069007,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -56,11 +56,11 @@
    "attempts": 40,
    "seeds": 20,
    "per_seed": 2,
-   "decisions_per_attempt": 8305.95,
-   "decisions_per_floor": 15.823310881979765,
+   "decisions_per_attempt": 8314.375,
+   "decisions_per_floor": 15.820862630052924,
    "games": {
-    "started": 430,
-    "completed": 427,
+    "started": 431,
+    "completed": 428,
     "excluded": 3,
     "excluded_cutoff": 0,
     "rerun": 3
@@ -146,9 +146,9 @@
     },
     {
      "ascension": 13,
-     "played": 13,
+     "played": 14,
      "won": 11,
-     "in_progress": 1
+     "in_progress": 0
     },
     {
      "ascension": 14,
@@ -199,20 +199,7 @@
    "memory": "own note",
    "track": "track 1",
    "cohort": "default",
-   "in_progress": {
-    "kind": "continuation",
-    "label": "in progress \u00b7 39 of 40 climbs finished \u00b7 1 still climbing above A12",
-    "short": "in progress \u00b7 1 still climbing above A12",
-    "since": "2026-11-19",
-    "planned": 40,
-    "climbs": 40,
-    "finished": 39,
-    "still_climbing": 1,
-    "above": 12,
-    "highest_rung": 20,
-    "bound": true,
-    "games_finished": 427
-   },
+   "in_progress": null,
    "single_climb": false
   },
   {
