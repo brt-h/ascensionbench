@@ -33,10 +33,10 @@
    "configuration": "gpt-6.1-sol (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 513.925,
+   "mean_floor": 515.2,
    "floor_interval": [
-    397.4366797804927,
-    630.4133202195072
+    398.90694573330234,
+    631.4930542666978
    ],
    "lower_bound": true,
    "preliminary": false,
@@ -45,8 +45,8 @@
     0.834958291820748,
     0.9861796228538989
    ],
-   "cost_per_attempt": 39.5144496,
-   "cost_per_decision": 0.004831429439545156,
+   "cost_per_attempt": 39.598191150000005,
+   "cost_per_decision": 0.004830918209184654,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -56,11 +56,11 @@
    "attempts": 40,
    "seeds": 20,
    "per_seed": 2,
-   "decisions_per_attempt": 8178.625,
-   "decisions_per_floor": 15.828747030798269,
+   "decisions_per_attempt": 8196.825,
+   "decisions_per_floor": 15.827334799238978,
    "games": {
-    "started": 423,
-    "completed": 420,
+    "started": 424,
+    "completed": 421,
     "excluded": 3,
     "excluded_cutoff": 0,
     "rerun": 3
@@ -104,15 +104,15 @@
     },
     {
      "ascension": 6,
-     "played": 25,
-     "won": 25,
-     "in_progress": 1
+     "played": 26,
+     "won": 26,
+     "in_progress": 0
     },
     {
      "ascension": 7,
      "played": 25,
      "won": 24,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 8,
@@ -201,17 +201,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 39 of 40 climbs finished \u00b7 1 still climbing above A5",
-    "short": "in progress \u00b7 1 still climbing above A5",
+    "label": "in progress \u00b7 39 of 40 climbs finished \u00b7 1 still climbing above A6",
+    "short": "in progress \u00b7 1 still climbing above A6",
     "since": "2026-11-19",
     "planned": 40,
     "climbs": 40,
     "finished": 39,
     "still_climbing": 1,
-    "above": 5,
+    "above": 6,
     "highest_rung": 20,
     "bound": true,
-    "games_finished": 420
+    "games_finished": 421
    },
    "single_climb": false
   },
