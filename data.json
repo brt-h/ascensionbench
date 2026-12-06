@@ -26,7 +26,7 @@
   ],
   "fingerprint_note": "This edition holds runs under two fingerprints: interface v10 and v10.1, a minor revision of it. A climb continued above Ascension 5 after the cap was raised plays its higher ascensions under v10.1 whichever version its first six were played under; its own page says which. v10.1 says which card reward is open when a rewards screen has two or more, and shows a rejected action as it was sent. Nothing else the model sees changed: replayed under v10.1, this edition's v10 runs differ at no more than 1.2% of any row's decision points."
  },
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "results_as_of": "2026-12-04",
  "rows": [
   {
@@ -372,10 +372,10 @@
    "configuration": "gpt-6.1-terra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 205.85714285714286,
+   "mean_floor": 208.23809523809524,
    "floor_interval": [
-    103.01671730145455,
-    320.93328269854544
+    104.62750759190534,
+    324.32249240809466
    ],
    "lower_bound": false,
    "preliminary": false,
@@ -384,8 +384,8 @@
     0.5490841802765406,
     0.8937214361088773
    ],
-   "cost_per_attempt": 7.60397719047619,
-   "cost_per_decision": 0.0023078988437635495,
+   "cost_per_attempt": 7.678953285714285,
+   "cost_per_decision": 0.00230846781189607,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -395,11 +395,11 @@
    "attempts": 21,
    "seeds": 20,
    "per_seed": null,
-   "decisions_per_attempt": 3294.7619047619046,
-   "decisions_per_floor": 15.46603241732402,
+   "decisions_per_attempt": 3326.4285714285716,
+   "decisions_per_floor": 15.450368494097072,
    "games": {
-    "started": 92,
-    "completed": 90,
+    "started": 93,
+    "completed": 91,
     "excluded": 2,
     "excluded_cutoff": 0,
     "rerun": 2
@@ -449,9 +449,9 @@
     },
     {
      "ascension": 7,
-     "played": 2,
+     "played": 3,
      "won": 1,
-     "in_progress": 1
+     "in_progress": 0
     },
     {
      "ascension": 8,
@@ -540,17 +540,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 17 of 40 climbs finished \u00b7 4 still climbing",
-    "short": "in progress \u00b7 4 still climbing",
+    "label": "in progress \u00b7 18 of 40 climbs finished \u00b7 3 still climbing",
+    "short": "in progress \u00b7 3 still climbing",
     "since": "2026-11-19",
     "planned": 40,
     "climbs": 21,
-    "finished": 17,
-    "still_climbing": 4,
+    "finished": 18,
+    "still_climbing": 3,
     "above": 0,
     "highest_rung": 20,
     "bound": false,
-    "games_finished": 90
+    "games_finished": 91
    },
    "single_climb": false
   },
