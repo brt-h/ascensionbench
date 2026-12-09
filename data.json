@@ -207,10 +207,10 @@
    "configuration": "gpt-6.1-terra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 249.04,
+   "mean_floor": 249.92,
    "floor_interval": [
-    130.74020256841274,
-    329.6597974315872
+    130.73329298678922,
+    330.76670701321075
    ],
    "lower_bound": false,
    "preliminary": false,
@@ -219,8 +219,8 @@
     0.6086866446346177,
     0.9113954589934752
    ],
-   "cost_per_attempt": 9.089844359999999,
-   "cost_per_decision": 0.002308754714105742,
+   "cost_per_attempt": 9.11561052,
+   "cost_per_decision": 0.0023071654062262717,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -230,11 +230,11 @@
    "attempts": 25,
    "seeds": 20,
    "per_seed": null,
-   "decisions_per_attempt": 3937.12,
-   "decisions_per_floor": 15.658744412917054,
+   "decisions_per_attempt": 3951.0,
+   "decisions_per_floor": 15.656801466785533,
    "games": {
-    "started": 132,
-    "completed": 130,
+    "started": 133,
+    "completed": 131,
     "excluded": 2,
     "excluded_cutoff": 0,
     "rerun": 2
@@ -272,9 +272,9 @@
     },
     {
      "ascension": 5,
-     "played": 6,
+     "played": 7,
      "won": 6,
-     "in_progress": 1
+     "in_progress": 0
     },
     {
      "ascension": 6,
@@ -375,17 +375,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 24 of 40 climbs finished \u00b7 1 still climbing above A4",
-    "short": "in progress \u00b7 1 still climbing above A4",
+    "label": "in progress \u00b7 25 of 40 climbs finished",
+    "short": null,
     "since": "2026-11-19",
     "planned": 40,
     "climbs": 25,
-    "finished": 24,
-    "still_climbing": 1,
-    "above": 4,
+    "finished": 25,
+    "still_climbing": 0,
+    "above": null,
     "highest_rung": 20,
     "bound": false,
-    "games_finished": 130
+    "games_finished": 131
    },
    "single_climb": false
   },
