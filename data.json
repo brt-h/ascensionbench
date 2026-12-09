@@ -207,10 +207,10 @@
    "configuration": "gpt-6.1-terra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 240.88,
+   "mean_floor": 242.92,
    "floor_interval": [
-    130.29299107705697,
-    319.907008922943
+    130.4949934586075,
+    322.2550065413925
    ],
    "lower_bound": false,
    "preliminary": false,
@@ -219,8 +219,8 @@
     0.6086866446346177,
     0.9113954589934752
    ],
-   "cost_per_attempt": 8.74956648,
-   "cost_per_decision": 0.002303220583125375,
+   "cost_per_attempt": 8.83206928,
+   "cost_per_decision": 0.0023051806859111556,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -230,11 +230,11 @@
    "attempts": 25,
    "seeds": 20,
    "per_seed": null,
-   "decisions_per_attempt": 3798.84,
-   "decisions_per_floor": 15.568862059975878,
+   "decisions_per_attempt": 3831.4,
+   "decisions_per_floor": 15.605332648211169,
    "games": {
-    "started": 128,
-    "completed": 126,
+    "started": 129,
+    "completed": 127,
     "excluded": 2,
     "excluded_cutoff": 0,
     "rerun": 2
@@ -248,15 +248,15 @@
     },
     {
      "ascension": 1,
-     "played": 19,
-     "won": 17,
-     "in_progress": 1
+     "played": 20,
+     "won": 18,
+     "in_progress": 0
     },
     {
      "ascension": 2,
      "played": 17,
      "won": 12,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 3,
@@ -375,17 +375,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 24 of 40 climbs finished \u00b7 1 still climbing",
-    "short": "in progress \u00b7 1 still climbing",
+    "label": "in progress \u00b7 24 of 40 climbs finished \u00b7 1 still climbing above A1",
+    "short": "in progress \u00b7 1 still climbing above A1",
     "since": "2026-11-19",
     "planned": 40,
     "climbs": 25,
     "finished": 24,
     "still_climbing": 1,
-    "above": 0,
+    "above": 1,
     "highest_rung": 20,
     "bound": false,
-    "games_finished": 126
+    "games_finished": 127
    },
    "single_climb": false
   },
