@@ -26,7 +26,7 @@
   ],
   "fingerprint_note": "This edition holds runs under two fingerprints: interface v10 and v10.1, a minor revision of it. A climb continued above Ascension 5 after the cap was raised plays its higher ascensions under v10.1 whichever version its first six were played under; its own page says which. v10.1 says which card reward is open when a rewards screen has two or more, and shows a rejected action as it was sent. Nothing else the model sees changed: replayed under v10.1, this edition's v10 runs differ at no more than 1.2% of any row's decision points."
  },
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "results_as_of": "2026-12-04",
  "rows": [
   {
@@ -207,10 +207,10 @@
    "configuration": "gpt-6.1-terra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 243.16666666666666,
+   "mean_floor": 245.29166666666666,
    "floor_interval": [
-    121.35034112807277,
-    373.0996588719272
+    122.75879100613771,
+    374.2412089938623
    ],
    "lower_bound": false,
    "preliminary": false,
@@ -219,8 +219,8 @@
     0.5952915551476452,
     0.9075531089521192
    ],
-   "cost_per_attempt": 8.82899925,
-   "cost_per_decision": 0.0023010412110287012,
+   "cost_per_attempt": 8.918029666666667,
+   "cost_per_decision": 0.002303284498251278,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -230,11 +230,11 @@
    "attempts": 24,
    "seeds": 20,
    "per_seed": null,
-   "decisions_per_attempt": 3836.9583333333335,
-   "decisions_per_floor": 15.672661030353582,
+   "decisions_per_attempt": 3871.875,
+   "decisions_per_floor": 15.652508524906962,
    "games": {
-    "started": 124,
-    "completed": 122,
+    "started": 125,
+    "completed": 123,
     "excluded": 2,
     "excluded_cutoff": 0,
     "rerun": 2
@@ -254,15 +254,15 @@
     },
     {
      "ascension": 2,
-     "played": 16,
-     "won": 11,
-     "in_progress": 1
+     "played": 17,
+     "won": 12,
+     "in_progress": 0
     },
     {
      "ascension": 3,
      "played": 11,
      "won": 9,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 4,
@@ -375,17 +375,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 23 of 40 climbs finished \u00b7 1 still climbing above A1",
-    "short": "in progress \u00b7 1 still climbing above A1",
+    "label": "in progress \u00b7 23 of 40 climbs finished \u00b7 1 still climbing above A2",
+    "short": "in progress \u00b7 1 still climbing above A2",
     "since": "2026-11-19",
     "planned": 40,
     "climbs": 24,
     "finished": 23,
     "still_climbing": 1,
-    "above": 1,
+    "above": 2,
     "highest_rung": 20,
     "bound": false,
-    "games_finished": 122
+    "games_finished": 123
    },
    "single_climb": false
   },
