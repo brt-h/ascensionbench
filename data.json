@@ -205,6 +205,192 @@
    "single_climb": false
   },
   {
+   "configuration": "gpt-6.1-terra (high)",
+   "metric": "ascent",
+   "cap": 20,
+   "mean_floor": 237.75,
+   "floor_interval": [
+    144.69752856537156,
+    334.55247143462844
+   ],
+   "lower_bound": false,
+   "preliminary": false,
+   "win_rate": 0.84375,
+   "win_interval": [
+    0.6824550744643347,
+    0.9313568089337279
+   ],
+   "cost_per_attempt": 8.677641937499999,
+   "cost_per_decision": 0.002309495841511693,
+   "api_equivalent": true,
+   "price_basis": "list",
+   "price_dates": [
+    "2026-10-14"
+   ],
+   "seconds_measured": 2.7525,
+   "attempts": 32,
+   "seeds": 20,
+   "per_seed": null,
+   "decisions_per_attempt": 3757.375,
+   "decisions_per_floor": 15.751682608143206,
+   "games": {
+    "started": 161,
+    "completed": 159,
+    "excluded": 2,
+    "excluded_cutoff": 0,
+    "rerun": 2
+   },
+   "by_rung": [
+    {
+     "ascension": 0,
+     "played": 32,
+     "won": 27,
+     "in_progress": 0
+    },
+    {
+     "ascension": 1,
+     "played": 27,
+     "won": 25,
+     "in_progress": 0
+    },
+    {
+     "ascension": 2,
+     "played": 24,
+     "won": 17,
+     "in_progress": 1
+    },
+    {
+     "ascension": 3,
+     "played": 17,
+     "won": 13,
+     "in_progress": 0
+    },
+    {
+     "ascension": 4,
+     "played": 13,
+     "won": 8,
+     "in_progress": 0
+    },
+    {
+     "ascension": 5,
+     "played": 8,
+     "won": 7,
+     "in_progress": 0
+    },
+    {
+     "ascension": 6,
+     "played": 7,
+     "won": 6,
+     "in_progress": 0
+    },
+    {
+     "ascension": 7,
+     "played": 6,
+     "won": 4,
+     "in_progress": 0
+    },
+    {
+     "ascension": 8,
+     "played": 4,
+     "won": 3,
+     "in_progress": 0
+    },
+    {
+     "ascension": 9,
+     "played": 3,
+     "won": 3,
+     "in_progress": 0
+    },
+    {
+     "ascension": 10,
+     "played": 3,
+     "won": 3,
+     "in_progress": 0
+    },
+    {
+     "ascension": 11,
+     "played": 3,
+     "won": 2,
+     "in_progress": 0
+    },
+    {
+     "ascension": 12,
+     "played": 2,
+     "won": 2,
+     "in_progress": 0
+    },
+    {
+     "ascension": 13,
+     "played": 2,
+     "won": 2,
+     "in_progress": 0
+    },
+    {
+     "ascension": 14,
+     "played": 2,
+     "won": 1,
+     "in_progress": 0
+    },
+    {
+     "ascension": 15,
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
+    },
+    {
+     "ascension": 16,
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
+    },
+    {
+     "ascension": 17,
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
+    },
+    {
+     "ascension": 18,
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
+    },
+    {
+     "ascension": 19,
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
+    },
+    {
+     "ascension": 20,
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
+    }
+   ],
+   "interface_versions": [
+    "v10.1"
+   ],
+   "memory": "own note",
+   "track": "track 1",
+   "cohort": "default",
+   "in_progress": {
+    "kind": "continuation",
+    "label": "in progress \u00b7 31 of 40 climbs finished \u00b7 1 still climbing above A1",
+    "short": "in progress \u00b7 1 still climbing above A1",
+    "since": "2026-11-19",
+    "planned": 40,
+    "climbs": 32,
+    "finished": 31,
+    "still_climbing": 1,
+    "above": 1,
+    "highest_rung": 20,
+    "bound": false,
+    "games_finished": 159
+   },
+   "single_climb": false
+  },
+  {
    "configuration": "google/gemini-4-hydrogen (high)",
    "metric": "ascent",
    "cap": 20,
@@ -368,192 +554,6 @@
    "cohort": "default",
    "in_progress": null,
    "single_climb": true
-  },
-  {
-   "configuration": "gpt-6.1-terra (high)",
-   "metric": "ascent",
-   "cap": 20,
-   "mean_floor": 236.15625,
-   "floor_interval": [
-    143.16820204888728,
-    333.5317979511127
-   ],
-   "lower_bound": false,
-   "preliminary": false,
-   "win_rate": 0.84375,
-   "win_interval": [
-    0.6824550744643347,
-    0.9313568089337279
-   ],
-   "cost_per_attempt": 8.601846375000001,
-   "cost_per_decision": 0.0023089299500901736,
-   "api_equivalent": true,
-   "price_basis": "list",
-   "price_dates": [
-    "2026-10-14"
-   ],
-   "seconds_measured": 2.7525,
-   "attempts": 32,
-   "seeds": 20,
-   "per_seed": null,
-   "decisions_per_attempt": 3725.46875,
-   "decisions_per_floor": 15.738202215986343,
-   "games": {
-    "started": 160,
-    "completed": 158,
-    "excluded": 2,
-    "excluded_cutoff": 0,
-    "rerun": 2
-   },
-   "by_rung": [
-    {
-     "ascension": 0,
-     "played": 32,
-     "won": 27,
-     "in_progress": 0
-    },
-    {
-     "ascension": 1,
-     "played": 26,
-     "won": 24,
-     "in_progress": 1
-    },
-    {
-     "ascension": 2,
-     "played": 24,
-     "won": 17,
-     "in_progress": 0
-    },
-    {
-     "ascension": 3,
-     "played": 17,
-     "won": 13,
-     "in_progress": 0
-    },
-    {
-     "ascension": 4,
-     "played": 13,
-     "won": 8,
-     "in_progress": 0
-    },
-    {
-     "ascension": 5,
-     "played": 8,
-     "won": 7,
-     "in_progress": 0
-    },
-    {
-     "ascension": 6,
-     "played": 7,
-     "won": 6,
-     "in_progress": 0
-    },
-    {
-     "ascension": 7,
-     "played": 6,
-     "won": 4,
-     "in_progress": 0
-    },
-    {
-     "ascension": 8,
-     "played": 4,
-     "won": 3,
-     "in_progress": 0
-    },
-    {
-     "ascension": 9,
-     "played": 3,
-     "won": 3,
-     "in_progress": 0
-    },
-    {
-     "ascension": 10,
-     "played": 3,
-     "won": 3,
-     "in_progress": 0
-    },
-    {
-     "ascension": 11,
-     "played": 3,
-     "won": 2,
-     "in_progress": 0
-    },
-    {
-     "ascension": 12,
-     "played": 2,
-     "won": 2,
-     "in_progress": 0
-    },
-    {
-     "ascension": 13,
-     "played": 2,
-     "won": 2,
-     "in_progress": 0
-    },
-    {
-     "ascension": 14,
-     "played": 2,
-     "won": 1,
-     "in_progress": 0
-    },
-    {
-     "ascension": 15,
-     "played": 1,
-     "won": 1,
-     "in_progress": 0
-    },
-    {
-     "ascension": 16,
-     "played": 1,
-     "won": 1,
-     "in_progress": 0
-    },
-    {
-     "ascension": 17,
-     "played": 1,
-     "won": 1,
-     "in_progress": 0
-    },
-    {
-     "ascension": 18,
-     "played": 1,
-     "won": 1,
-     "in_progress": 0
-    },
-    {
-     "ascension": 19,
-     "played": 1,
-     "won": 1,
-     "in_progress": 0
-    },
-    {
-     "ascension": 20,
-     "played": 1,
-     "won": 1,
-     "in_progress": 0
-    }
-   ],
-   "interface_versions": [
-    "v10.1"
-   ],
-   "memory": "own note",
-   "track": "track 1",
-   "cohort": "default",
-   "in_progress": {
-    "kind": "continuation",
-    "label": "in progress \u00b7 31 of 40 climbs finished \u00b7 1 still climbing",
-    "short": "in progress \u00b7 1 still climbing",
-    "since": "2026-11-19",
-    "planned": 40,
-    "climbs": 32,
-    "finished": 31,
-    "still_climbing": 1,
-    "above": 0,
-    "highest_rung": 20,
-    "bound": false,
-    "games_finished": 158
-   },
-   "single_climb": false
   },
   {
    "configuration": "claude-opus-5-5 (high)",
