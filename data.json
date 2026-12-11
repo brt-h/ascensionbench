@@ -208,10 +208,10 @@
    "configuration": "gpt-6.1-terra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 239.27272727272728,
+   "mean_floor": 240.8181818181818,
    "floor_interval": [
-    143.54424191617176,
-    328.05575808382827
+    144.74817253326097,
+    329.401827466739
    ],
    "lower_bound": false,
    "preliminary": false,
@@ -220,8 +220,8 @@
     0.6907978686153953,
     0.9334964074203904
    ],
-   "cost_per_attempt": 8.754822787878787,
-   "cost_per_decision": 0.0023085030123851376,
+   "cost_per_attempt": 8.796984212121211,
+   "cost_per_decision": 0.0023069931179719476,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
@@ -231,11 +231,11 @@
    "attempts": 33,
    "seeds": 20,
    "per_seed": null,
-   "decisions_per_attempt": 3792.4242424242425,
-   "decisions_per_floor": 15.634230382236407,
+   "decisions_per_attempt": 3813.181818181818,
+   "decisions_per_floor": 15.640172152884057,
    "games": {
-    "started": 167,
-    "completed": 165,
+    "started": 168,
+    "completed": 166,
     "excluded": 2,
     "excluded_cutoff": 0,
     "rerun": 2
@@ -249,15 +249,15 @@
     },
     {
      "ascension": 1,
-     "played": 27,
-     "won": 25,
-     "in_progress": 1
+     "played": 28,
+     "won": 26,
+     "in_progress": 0
     },
     {
      "ascension": 2,
      "played": 25,
      "won": 18,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 3,
@@ -376,17 +376,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 32 of 40 climbs finished \u00b7 1 still climbing",
-    "short": "in progress \u00b7 1 still climbing",
+    "label": "in progress \u00b7 32 of 40 climbs finished \u00b7 1 still climbing above A1",
+    "short": "in progress \u00b7 1 still climbing above A1",
     "since": "2026-11-19",
     "planned": 40,
     "climbs": 33,
     "finished": 32,
     "still_climbing": 1,
-    "above": 0,
+    "above": 1,
     "highest_rung": 20,
     "bound": false,
-    "games_finished": 165
+    "games_finished": 166
    },
    "single_climb": false
   },
