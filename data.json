@@ -208,34 +208,34 @@
    "configuration": "gpt-6.1-terra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 251.11111111111111,
+   "mean_floor": 245.7027027027027,
    "floor_interval": [
-    154.82163936977392,
-    344.32836063022603
+    152.71813796843438,
+    311.6318620315657
    ],
    "lower_bound": false,
    "preliminary": false,
-   "win_rate": 0.8611111111111112,
+   "win_rate": 0.8648648648648649,
    "win_interval": [
-    0.7134014871960681,
-    0.9391827463688489
+    0.7202227252929444,
+    0.9408679273749238
    ],
-   "cost_per_attempt": 9.1135115,
-   "cost_per_decision": 0.0022941020326823435,
+   "cost_per_attempt": 8.915071486486488,
+   "cost_per_decision": 0.0022946299529745676,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
     "2026-10-14"
    ],
    "seconds_measured": 2.7525,
-   "attempts": 36,
+   "attempts": 37,
    "seeds": 20,
    "per_seed": null,
-   "decisions_per_attempt": 3972.5833333333335,
-   "decisions_per_floor": 15.644358478204744,
+   "decisions_per_attempt": 3885.189189189189,
+   "decisions_per_floor": 15.61316489983249,
    "games": {
-    "started": 191,
-    "completed": 189,
+    "started": 192,
+    "completed": 190,
     "excluded": 2,
     "excluded_cutoff": 0,
     "rerun": 2
@@ -243,15 +243,15 @@
    "by_rung": [
     {
      "ascension": 0,
-     "played": 36,
-     "won": 31,
+     "played": 37,
+     "won": 32,
      "in_progress": 0
     },
     {
      "ascension": 1,
      "played": 31,
      "won": 29,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 2,
@@ -376,17 +376,17 @@
    "cohort": "default",
    "in_progress": {
     "kind": "continuation",
-    "label": "in progress \u00b7 36 of 40 climbs finished",
-    "short": null,
+    "label": "in progress \u00b7 36 of 40 climbs finished \u00b7 1 still climbing",
+    "short": "in progress \u00b7 1 still climbing",
     "since": "2026-11-19",
     "planned": 40,
-    "climbs": 36,
+    "climbs": 37,
     "finished": 36,
-    "still_climbing": 0,
-    "above": null,
+    "still_climbing": 1,
+    "above": 0,
     "highest_rung": 20,
     "bound": false,
-    "games_finished": 189
+    "games_finished": 190
    },
    "single_climb": false
   },
