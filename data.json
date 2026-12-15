@@ -34,28 +34,28 @@
    "configuration": "gpt-6.3-astra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 918,
+   "mean_floor": 969,
    "floor_interval": null,
    "lower_bound": false,
    "preliminary": false,
    "win_rate": 1.0,
    "win_interval": null,
-   "cost_per_attempt": 289.57765600000005,
-   "cost_per_decision": 0.01985040142582945,
+   "cost_per_attempt": 306.29900000000004,
+   "cost_per_decision": 0.019857309562398704,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
     "2026-12-12"
    ],
-   "seconds_measured": 2.093,
+   "seconds_measured": 2.096,
    "attempts": 1,
    "seeds": 1,
    "per_seed": 1,
-   "decisions_per_attempt": 14588.0,
-   "decisions_per_floor": 15.89106753812636,
+   "decisions_per_attempt": 15425.0,
+   "decisions_per_floor": 15.918472652218782,
    "games": {
-    "started": 18,
-    "completed": 18,
+    "started": 19,
+    "completed": 19,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -171,15 +171,15 @@
     },
     {
      "ascension": 18,
-     "played": 0,
-     "won": 0,
-     "in_progress": 1
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
     },
     {
      "ascension": 19,
      "played": 0,
      "won": 0,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 20,
@@ -196,10 +196,10 @@
    "cohort": "default",
    "in_progress": {
     "kind": "new",
-    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 A8 done \u00b7 A9 done \u00b7 A10 done \u00b7 A11 done \u00b7 A12 done \u00b7 A13 done \u00b7 A14 done \u00b7 A15 done \u00b7 A16 done \u00b7 A17 done \u00b7 0 of 1 climbs at A18 \u00b7 1 climbing",
+    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 A8 done \u00b7 A9 done \u00b7 A10 done \u00b7 A11 done \u00b7 A12 done \u00b7 A13 done \u00b7 A14 done \u00b7 A15 done \u00b7 A16 done \u00b7 A17 done \u00b7 A18 done \u00b7 0 of 1 climbs at A19 \u00b7 1 climbing",
     "since": "2026-12-14",
     "planned": 1,
-    "games_finished": 18
+    "games_finished": 19
    },
    "single_climb": true
   },
