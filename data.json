@@ -375,28 +375,28 @@
    "configuration": "gpt-6.2-astra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 408,
+   "mean_floor": 459,
    "floor_interval": null,
    "lower_bound": false,
    "preliminary": false,
    "win_rate": 1.0,
    "win_interval": null,
-   "cost_per_attempt": 107.08810399999999,
-   "cost_per_decision": 0.017994976306503107,
+   "cost_per_attempt": 120.96091999999999,
+   "cost_per_decision": 0.01806465352449223,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
     "2026-11-19"
    ],
-   "seconds_measured": 1.929,
+   "seconds_measured": 1.92,
    "attempts": 1,
    "seeds": 1,
    "per_seed": 1,
-   "decisions_per_attempt": 5951.0,
-   "decisions_per_floor": 14.58578431372549,
+   "decisions_per_attempt": 6696.0,
+   "decisions_per_floor": 14.588235294117647,
    "games": {
-    "started": 8,
-    "completed": 8,
+    "started": 9,
+    "completed": 9,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -452,15 +452,15 @@
     },
     {
      "ascension": 8,
-     "played": 0,
-     "won": 0,
-     "in_progress": 1
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
     },
     {
      "ascension": 9,
      "played": 0,
      "won": 0,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 10,
@@ -537,10 +537,10 @@
    "cohort": "default",
    "in_progress": {
     "kind": "new",
-    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 0 of 1 climbs at A8 \u00b7 1 climbing",
+    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 A8 done \u00b7 0 of 1 climbs at A9 \u00b7 1 climbing",
     "since": "2026-12-15",
     "planned": 1,
-    "games_finished": 8
+    "games_finished": 9
    },
    "single_climb": true
   },
