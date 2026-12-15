@@ -34,28 +34,28 @@
    "configuration": "gpt-6.3-astra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 816,
+   "mean_floor": 867,
    "floor_interval": null,
    "lower_bound": false,
    "preliminary": false,
    "win_rate": 1.0,
    "win_interval": null,
-   "cost_per_attempt": 256.302088,
-   "cost_per_decision": 0.01981615030153085,
+   "cost_per_attempt": 272.10587200000003,
+   "cost_per_decision": 0.019808245759627287,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
     "2026-12-12"
    ],
-   "seconds_measured": 2.099,
+   "seconds_measured": 2.094,
    "attempts": 1,
    "seeds": 1,
    "per_seed": 1,
-   "decisions_per_attempt": 12934.0,
-   "decisions_per_floor": 15.85049019607843,
+   "decisions_per_attempt": 13737.0,
+   "decisions_per_floor": 15.844290657439446,
    "games": {
-    "started": 16,
-    "completed": 16,
+    "started": 17,
+    "completed": 17,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -159,15 +159,15 @@
     },
     {
      "ascension": 16,
-     "played": 0,
-     "won": 0,
-     "in_progress": 1
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
     },
     {
      "ascension": 17,
      "played": 0,
      "won": 0,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 18,
@@ -196,10 +196,10 @@
    "cohort": "default",
    "in_progress": {
     "kind": "new",
-    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 A8 done \u00b7 A9 done \u00b7 A10 done \u00b7 A11 done \u00b7 A12 done \u00b7 A13 done \u00b7 A14 done \u00b7 A15 done \u00b7 0 of 1 climbs at A16 \u00b7 1 climbing",
+    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 A8 done \u00b7 A9 done \u00b7 A10 done \u00b7 A11 done \u00b7 A12 done \u00b7 A13 done \u00b7 A14 done \u00b7 A15 done \u00b7 A16 done \u00b7 0 of 1 climbs at A17 \u00b7 1 climbing",
     "since": "2026-12-14",
     "planned": 1,
-    "games_finished": 16
+    "games_finished": 17
    },
    "single_climb": true
   },
