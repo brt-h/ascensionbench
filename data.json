@@ -700,13 +700,7 @@
    "memory": "own note",
    "track": "track 1",
    "cohort": "default",
-   "in_progress": {
-    "kind": "new",
-    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done",
-    "since": "2026-12-15",
-    "planned": 1,
-    "games_finished": 6
-   },
+   "in_progress": null,
    "single_climb": true
   },
   {
