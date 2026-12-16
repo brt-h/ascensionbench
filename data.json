@@ -201,28 +201,28 @@
    "configuration": "gpt-6.2-astra (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 765,
+   "mean_floor": 816,
    "floor_interval": null,
    "lower_bound": false,
    "preliminary": false,
    "win_rate": 1.0,
    "win_interval": null,
-   "cost_per_attempt": 210.54080799999997,
-   "cost_per_decision": 0.018216024225644573,
+   "cost_per_attempt": 223.91356799999997,
+   "cost_per_decision": 0.01818661208576998,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
     "2026-11-19"
    ],
-   "seconds_measured": 1.879,
+   "seconds_measured": 1.871,
    "attempts": 1,
    "seeds": 1,
    "per_seed": 1,
-   "decisions_per_attempt": 11558.0,
-   "decisions_per_floor": 15.108496732026143,
+   "decisions_per_attempt": 12312.0,
+   "decisions_per_floor": 15.088235294117647,
    "games": {
-    "started": 15,
-    "completed": 15,
+    "started": 16,
+    "completed": 16,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -320,15 +320,15 @@
     },
     {
      "ascension": 15,
-     "played": 0,
-     "won": 0,
-     "in_progress": 1
+     "played": 1,
+     "won": 1,
+     "in_progress": 0
     },
     {
      "ascension": 16,
      "played": 0,
      "won": 0,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 17,
@@ -363,10 +363,10 @@
    "cohort": "default",
    "in_progress": {
     "kind": "new",
-    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 A8 done \u00b7 A9 done \u00b7 A10 done \u00b7 A11 done \u00b7 A12 done \u00b7 A13 done \u00b7 A14 done \u00b7 0 of 1 climbs at A15 \u00b7 1 climbing",
+    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done \u00b7 A5 done \u00b7 A6 done \u00b7 A7 done \u00b7 A8 done \u00b7 A9 done \u00b7 A10 done \u00b7 A11 done \u00b7 A12 done \u00b7 A13 done \u00b7 A14 done \u00b7 A15 done \u00b7 0 of 1 climbs at A16 \u00b7 1 climbing",
     "since": "2026-12-15",
     "planned": 1,
-    "games_finished": 15
+    "games_finished": 16
    },
    "single_climb": true
   },
