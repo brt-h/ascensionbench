@@ -1389,10 +1389,10 @@
    "configuration": "meta/muse-ember-1.1 (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 52.088235294117645,
+   "mean_floor": 53.588235294117645,
    "floor_interval": [
-    34.54425620854085,
-    71.80574379145915
+    34.2602853645561,
+    74.63971463544391
    ],
    "lower_bound": false,
    "preliminary": false,
@@ -1401,20 +1401,20 @@
     0.14601027541553796,
     0.4311746216289845
    ],
-   "cost_per_attempt": 0.3300832941176471,
-   "cost_per_decision": 0.00039184497747983657,
+   "cost_per_attempt": 0.3393299117647059,
+   "cost_per_decision": 0.0003924757449993196,
    "api_equivalent": false,
    "price_basis": "recorded",
    "price_dates": [],
-   "seconds_measured": 2.159,
+   "seconds_measured": 2.161,
    "attempts": 34,
    "seeds": 20,
    "per_seed": null,
-   "decisions_per_attempt": 842.3823529411765,
-   "decisions_per_floor": 16.159446099625807,
+   "decisions_per_attempt": 864.5882352941177,
+   "decisions_per_floor": 16.210772512543915,
    "games": {
-    "started": 47,
-    "completed": 47,
+    "started": 48,
+    "completed": 48,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -1428,15 +1428,15 @@
     },
     {
      "ascension": 1,
-     "played": 8,
-     "won": 2,
-     "in_progress": 1
+     "played": 9,
+     "won": 3,
+     "in_progress": 0
     },
     {
      "ascension": 2,
      "played": 2,
      "won": 2,
-     "in_progress": 0
+     "in_progress": 1
     },
     {
      "ascension": 3,
@@ -1558,7 +1558,7 @@
     "label": "in progress \u00b7 34 of 40 climbs at A0 \u00b7 1 climbing",
     "since": "2026-12-16",
     "planned": 40,
-    "games_finished": 47
+    "games_finished": 48
    },
    "single_climb": false
   },
