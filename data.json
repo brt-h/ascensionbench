@@ -1389,32 +1389,32 @@
    "configuration": "meta/muse-ember-1.1 (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 51.87179487179487,
+   "mean_floor": 50.875,
    "floor_interval": [
-    33.80634607763356,
-    68.99365392236643
+    33.121169340894234,
+    68.62883065910577
    ],
    "lower_bound": false,
    "preliminary": false,
-   "win_rate": 0.2564102564102564,
+   "win_rate": 0.25,
    "win_interval": [
-    0.14568625843452188,
-    0.410819567678415
+    0.14186967895549518,
+    0.40194259066970106
    ],
-   "cost_per_attempt": 0.32765341025641026,
-   "cost_per_decision": 0.00039158161983268464,
+   "cost_per_attempt": 0.320778,
+   "cost_per_decision": 0.0003913239196071853,
    "api_equivalent": false,
    "price_basis": "recorded",
    "price_dates": [],
-   "seconds_measured": 2.155,
-   "attempts": 39,
+   "seconds_measured": 2.154,
+   "attempts": 40,
    "seeds": 20,
-   "per_seed": null,
-   "decisions_per_attempt": 836.7435897435897,
-   "decisions_per_floor": 16.139470776820083,
+   "per_seed": 2,
+   "decisions_per_attempt": 819.725,
+   "decisions_per_floor": 16.058900674066248,
    "games": {
-    "started": 55,
-    "completed": 55,
+    "started": 56,
+    "completed": 56,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -1422,7 +1422,7 @@
    "by_rung": [
     {
      "ascension": 0,
-     "played": 39,
+     "played": 40,
      "won": 10,
      "in_progress": 0
     },
@@ -1555,10 +1555,10 @@
    "cohort": "default",
    "in_progress": {
     "kind": "new",
-    "label": "in progress \u00b7 39 of 40 climbs at A0",
+    "label": "in progress \u00b7 A0 done \u00b7 A1 done \u00b7 A2 done \u00b7 A3 done \u00b7 A4 done",
     "since": "2026-12-16",
     "planned": 40,
-    "games_finished": 55
+    "games_finished": 56
    },
    "single_climb": false
   },
