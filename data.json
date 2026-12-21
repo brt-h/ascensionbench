@@ -368,7 +368,7 @@
    "configuration": "gpt-6.2-sol (high)",
    "metric": "ascent",
    "cap": 20,
-   "mean_floor": 565,
+   "mean_floor": 576,
    "floor_interval": [
     0.0,
     1071.0
@@ -380,22 +380,22 @@
     0.43849391955098227,
     1.0
    ],
-   "cost_per_attempt": 50.51057466666666,
-   "cost_per_decision": 0.00535921216622458,
+   "cost_per_attempt": 51.20558133333333,
+   "cost_per_decision": 0.005351381035323625,
    "api_equivalent": true,
    "price_basis": "list",
    "price_dates": [
     "2026-11-19"
    ],
-   "seconds_measured": 5.215,
+   "seconds_measured": 5.222,
    "attempts": 3,
    "seeds": 3,
    "per_seed": 1,
-   "decisions_per_attempt": 9425.0,
-   "decisions_per_floor": 15.801800796219815,
+   "decisions_per_attempt": 9568.666666666666,
+   "decisions_per_floor": 15.77500597371565,
    "games": {
-    "started": 34,
-    "completed": 34,
+    "started": 35,
+    "completed": 35,
     "excluded": 0,
     "excluded_cutoff": 0,
     "rerun": 0
@@ -505,9 +505,9 @@
     },
     {
      "ascension": 17,
-     "played": 0,
+     "played": 1,
      "won": 0,
-     "in_progress": 1
+     "in_progress": 0
     },
     {
      "ascension": 18,
@@ -536,10 +536,10 @@
    "cohort": "default",
    "in_progress": {
     "kind": "new",
-    "label": "in progress \u00b7 3 of 20 climbs at A0 \u00b7 1 climbing",
+    "label": "in progress \u00b7 3 of 20 climbs at A0",
     "since": "2026-12-19",
     "planned": 20,
-    "games_finished": 34
+    "games_finished": 35
    },
    "single_climb": false
   },
